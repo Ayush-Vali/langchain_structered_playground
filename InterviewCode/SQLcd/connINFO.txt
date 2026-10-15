@@ -1,0 +1,32 @@
+Connection name*
+
+MySQL Local
+
+
+
+Connect using* :
+Server and Port
+
+
+Server Address*:
+localhost
+
+Port*:
+3306
+
+
+Database*
+sys
+
+
+Username*
+root
+
+
+Password mode:
+Ask on Connect
+
+
+Connection Timout:
+30
+
